@@ -21,10 +21,7 @@ a{color:#3A4BE0}a:hover{color:#2A37B0}
     <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #4F5560">O que está na tela neste momento. Só leitura: nada é enviado nem avisado.</p>
   </header>
 
-  <div style="align-self: flex-start; display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 999px; background: #FFFFFF; border: 1px solid #E1E4EA">
-    <div aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: {{ dot }}"></div>
-    <span style="font-size: 13px; font-weight: 600">{{ status }}</span>
-  </div>
+  <p style="align-self: flex-start; margin: 0; height: 32px; padding: 0 12px; border-radius: 999px; background: #EEF0FF; color: #2A37B0; font-size: 13px; font-weight: 600; display: flex; align-items: center">Ideia futura · fora do MVP</p>
 
   <div style="display: flex; flex-direction: column; align-items: center; padding: 8px 0">
     <div style="position: relative; width: 300px; height: 196px; border-radius: 40px; background: #A9D9C6; box-shadow: inset 0 -5px 0 rgba(0,0,0,0.07)">
@@ -77,10 +74,9 @@ letra grande</p>
   </nav>
 </main>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"viewer":{"editor":"enum","options":["Ana","Bia"],"default":"Ana","section":"Quem entrou"},"night":{"editor":"boolean","default":false,"section":"Estado"},"$preview":{"width":390,"height":844}}'>
+<script type="text/x-dc" data-dc-script data-props='{"viewer":{"editor":"enum","options":["Ana","Bia"],"default":"Ana","section":"Quem entrou"},"$preview":{"width":390,"height":844}}'>
 class Component extends DCLogic {
   renderVals() {
-    const night = this.props.night ?? false;
     const viewer = this.props.viewer ?? 'Ana';
     const by = (author) => 'por ' + (author === viewer ? author : '[apelido]');
     const shape = ['01110001110','11111011111','11111111111','11111111111','01111111110','00111111100','00011111000','00001110000','00000100000'];
@@ -94,10 +90,8 @@ class Component extends DCLogic {
       heart,
       nowBy: by('Ana'),
       b1: by('Bia'), b2: by('Ana'), b3: by('Bia'),
-      showArt: !night,
-      screenBg: night ? '#050506' : '#24283A',
-      dot: night ? '#5C6270' : '#2E9E5B',
-      status: night ? 'Tela apagada · noite' : 'Tela acesa'
+      showArt: true,
+      screenBg: '#24283A'
     };
   }
 }

@@ -41,7 +41,7 @@ Os nomes que aparecem nas telas ("Ana", "[apelido]") são exemplos. Nomes reais 
 
 1. **Entrar** — só e-mail, sem senha: o link de acesso chega por e-mail. Só as duas pessoas entram.
 2. **Galeria** — cumprimenta quem entrou ("Oi, Ana."). Filtros: Todos, Fotos, Ilustrações, Bilhetes, Pixel art, em uma linha com rolagem horizontal (o último chip pode ficar cortado na borda, como dica de que a linha rola). Cartões em duas colunas: miniatura 16:9, tipo, rótulo de autoria e botão de ocultar. O botão só aparece em itens que a pessoa pode ocultar (FR-13): os que ela enviou, ou qualquer item se ela tem o objeto no quarto. Item oculto continua na lista, esmaecido, com "Mostrar". O botão de ícone tem rótulo acessível completo, por exemplo `aria-label="Ocultar foto por Ana"`, e não só "Ocultar".
-3. **Enviar** — "Enviando como {nome}". Prévia 16:9 na proporção exata da tela do dispositivo. O tipo escolhido (Foto, Ilustração, Bilhete, Pixel art) muda a dica; os cantos de recorte aparecem só em fotos. O celular gera o original reduzido (até 2048 px; pixel art em PNG no tamanho original), o recorte normalizado e a versão para a tela, um arquivo derivado. Ver [ADR-006](../decisions/ADR-006-image-pipeline.md). O texto "reduzida para 1280×720" em `screens/06` e `source/App-Enviar.dc.html` está desatualizado.
+3. **Enviar** — "Enviando como {nome}". Prévia 16:9 na proporção exata da tela do dispositivo. O tipo escolhido (Foto, Ilustração, Bilhete, Pixel art) muda a dica; os cantos de recorte aparecem só em fotos. O celular gera o original reduzido (até 2048 px; pixel art em PNG no tamanho original), o recorte normalizado e a versão para a tela, um arquivo derivado. Ver [ADR-006](../decisions/ADR-006-image-pipeline.md).
 4. **Agora na galeria** — **fora do MVP** (owner, 16/12/2026). Fica registrada como ideia futura: mostraria o item atual e os anteriores, sem estado da tela. Só volta depois de combinar com quem tem o objeto no quarto, porque expõe o que acontece lá. Exigiria um fluxo novo do dispositivo para o backend, que a arquitetura do MVP não tem.
 
 ### Estados que as telas precisam ter
@@ -54,7 +54,7 @@ O design só mostra o caso feliz. A implementação precisa cobrir também:
 
 Nenhum desses estados vira notificação: tudo aparece só na tela em que a pessoa já está.
 
-No MVP, as telas 2 e 3 têm barra inferior só com Galeria e Enviar. As imagens `screens/05–07` e os arquivos em `source/` ainda mostram a aba Agora: estão desatualizados nesse ponto.
+No MVP, as telas 2 e 3 têm barra inferior só com Galeria e Enviar. A tela 07 continua na pasta só como referência da ideia futura e vem marcada "Ideia futura · fora do MVP".
 
 ## Ocultar itens
 

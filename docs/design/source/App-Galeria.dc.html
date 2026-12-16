@@ -35,7 +35,7 @@ a{color:#3A4BE0}a:hover{color:#2A37B0}
       <div data-picture-slot style="width: 100%; aspect-ratio: 16 / 9; background: #D9DEE8; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #4F5560">Foto</div>
       <div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 6px 6px 12px">
         <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600">Foto</span><span style="font-size: 12px; color: #5C6270">{{ a1 }}</span></div>
-        <button type="button" aria-label="Ocultar" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button>
+        <sc-if value="{{ h1 }}" hint-placeholder-val="{{ true }}"><button type="button" aria-label="Ocultar foto {{ a1 }}" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button></sc-if>
       </div>
     </article>
 
@@ -47,7 +47,7 @@ a{color:#3A4BE0}a:hover{color:#2A37B0}
       </div>
       <div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 6px 6px 12px">
         <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600">Pixel art</span><span style="font-size: 12px; color: #5C6270">{{ a2 }}</span></div>
-        <button type="button" aria-label="Ocultar" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button>
+        <sc-if value="{{ h2 }}" hint-placeholder-val="{{ true }}"><button type="button" aria-label="Ocultar pixel art {{ a2 }}" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button></sc-if>
       </div>
     </article>
 
@@ -58,7 +58,7 @@ letra grande</p>
       </div>
       <div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 6px 6px 12px">
         <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600">Bilhete</span><span style="font-size: 12px; color: #5C6270">{{ a3 }}</span></div>
-        <button type="button" aria-label="Ocultar" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button>
+        <sc-if value="{{ h3 }}" hint-placeholder-val="{{ true }}"><button type="button" aria-label="Ocultar bilhete {{ a3 }}" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button></sc-if>
       </div>
     </article>
 
@@ -72,7 +72,7 @@ letra grande</p>
       </div>
       <div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 6px 6px 12px">
         <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600">Ilustração</span><span style="font-size: 12px; color: #5C6270">{{ a4 }}</span></div>
-        <button type="button" aria-label="Ocultar" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button>
+        <sc-if value="{{ h4 }}" hint-placeholder-val="{{ true }}"><button type="button" aria-label="Ocultar ilustração {{ a4 }}" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button></sc-if>
       </div>
     </article>
 
@@ -80,7 +80,7 @@ letra grande</p>
       <div data-picture-slot style="width: 100%; aspect-ratio: 16 / 9; background: #ECEEF3; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #5C6270">Foto</div>
       <div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 6px 6px 12px">
         <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600; color: #5C6270">Oculto</span><span style="font-size: 12px; color: #5C6270; white-space: nowrap">{{ a5 }}</span></div>
-        <button type="button" style="flex: none; height: 44px; padding: 0 6px; border: none; background: none; color: #3A4BE0; font: 600 13px Inter, sans-serif">Mostrar</button>
+        <sc-if value="{{ h5 }}" hint-placeholder-val="{{ true }}"><button type="button" aria-label="Mostrar foto {{ a5 }}" style="flex: none; height: 44px; padding: 0 6px; border: none; background: none; color: #3A4BE0; font: 600 13px Inter, sans-serif">Mostrar</button></sc-if>
       </div>
     </article>
 
@@ -88,15 +88,14 @@ letra grande</p>
       <div data-picture-slot style="width: 100%; aspect-ratio: 16 / 9; background: #D9DEE8; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #4F5560">Foto</div>
       <div style="display: flex; align-items: center; justify-content: space-between; padding: 6px 6px 6px 12px">
         <div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; font-weight: 600">Foto</span><span style="font-size: 12px; color: #5C6270">{{ a6 }}</span></div>
-        <button type="button" aria-label="Ocultar" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button>
+        <sc-if value="{{ h6 }}" hint-placeholder-val="{{ true }}"><button type="button" aria-label="Ocultar foto {{ a6 }}" style="width: 44px; height: 44px; border: none; background: none; display: flex; align-items: center; justify-content: center; color: #4F5560"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c5 0 9 4.5 10 7a11.7 11.7 0 0 1-2.4 3.4M6.4 6.4C4 7.8 2.6 10.1 2 12c1 2.5 5 7 10 7 1.6 0 3.1-.4 4.4-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button></sc-if>
       </div>
     </article>
   </section>
 
-  <nav aria-label="Navegação principal" style="position: absolute; left: 0; right: 0; bottom: 0; height: 80px; box-sizing: border-box; padding: 8px 24px 16px; background: #FFFFFF; border-top: 1px solid #E1E4EA; display: flex; justify-content: space-around">
+  <nav aria-label="Navegação principal" style="position: absolute; left: 0; right: 0; bottom: 0; height: 80px; box-sizing: border-box; padding: 8px 24px 16px; background: #FFFFFF; border-top: 1px solid #E1E4EA; display: flex; justify-content: space-evenly">
     <a href="App-Galeria.dc.html" aria-current="page" style="width: 88px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #3A4BE0; font-size: 12px; font-weight: 600"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg>Galeria</a>
     <a href="App-Enviar.dc.html" style="width: 88px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #4F5560; font-size: 12px; font-weight: 500"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>Enviar</a>
-    <a href="App-Agora.dc.html" style="width: 88px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; text-decoration: none; color: #4F5560; font-size: 12px; font-weight: 500"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M9 2.5l3 3.5 3-3.5M8 22h8"/></svg>Agora</a>
   </nav>
 </main>
 </x-dc>
@@ -109,11 +108,15 @@ class Component extends DCLogic {
     shape.forEach((row) => row.split('').forEach((c) => cat.push({ color: colors[c] })));
     const viewer = this.props.viewer ?? 'Ana';
     const by = (author) => 'por ' + (author === viewer ? author : '[apelido]');
+    // FR-13: cada pessoa oculta o que enviou; quem tem o objeto no quarto (Ana) oculta qualquer item
+    const can = (author) => viewer === 'Ana' || author === viewer;
     return {
       cat,
       viewerName: viewer,
       a1: by('Bia'), a2: by('Ana'), a3: by('Ana'),
-      a4: by('Bia'), a5: by('Bia'), a6: by('Ana')
+      a4: by('Bia'), a5: by('Bia'), a6: by('Ana'),
+      h1: can('Bia'), h2: can('Ana'), h3: can('Ana'),
+      h4: can('Bia'), h5: can('Bia'), h6: can('Ana')
     };
   }
 }
