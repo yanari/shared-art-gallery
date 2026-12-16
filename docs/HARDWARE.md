@@ -18,9 +18,7 @@ No Arduino board has been confirmed.
 
 ## Display direction
 
-Leading candidate: colour IPS LCD, HDMI preferred, horizontal, 7 inches leading (6 inches still under consideration), at least 800×480 with 1024×600 desirable, wide viewing angles, good image quality for photos/illustrations, and **documented actual backlight-off capability**.
-
-Do not order based on size/resolution alone.
+**DECIDED ([ADR-005](decisions/ADR-005-touch-display-2-dsi.md)):** Raspberry Pi Touch Display 2, 7", DSI, rotated to 1280×720 landscape, powered from the Pi's GPIO 5 V. The 6-inch option and HDMI displays are no longer candidates. Real backlight-off behavior is still unvalidated and must be tested on arrival, before cutting the enclosure.
 
 ## Critical backlight requirement
 
@@ -47,7 +45,7 @@ Soft Box, Prism, Retro TV, and Pixel Glass remain design directions. Retro TV + 
 - [ ] Identify exact Pi model/revision.
 - [ ] Test Pi boot and HDMI output.
 - [ ] Test Wi-Fi at intended location.
-- [ ] Shortlist 6-inch and 7-inch IPS displays.
+- [x] Choose display (Touch Display 2, ADR-005).
 - [ ] Verify manufacturer backlight-control documentation.
 - [ ] Test backlight off/on while Pi stays powered.
 - [ ] Check brightness/viewing angles at about 2 m.

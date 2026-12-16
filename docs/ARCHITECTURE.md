@@ -22,7 +22,7 @@ Raspberry Pi 3B
     +--> Display player (Chromium kiosk or dedicated web player)
                 |
                 v
-          HDMI IPS display
+          Touch Display 2 (DSI, 1280×720 landscape)
 ```
 
 ## Responsibilities
@@ -56,7 +56,7 @@ If the display process also downloads files, slow requests can interfere with vi
 | Local sync | Node.js or Python service | OPEN |
 | Playback | Chromium kiosk web app | WORKING HYPOTHESIS |
 | Host | Raspberry Pi 3B | Leading candidate |
-| Display | 6–7 inch HDMI IPS LCD | OPEN; 7-inch leads |
+| Display | Raspberry Pi Touch Display 2, 7", DSI, 1280×720 landscape | DECIDED ([ADR-005](decisions/ADR-005-touch-display-2-dsi.md)); hardware validation pending |
 | Offline cache | Local filesystem + manifest | WORKING HYPOTHESIS |
 
 ## Desired qualities

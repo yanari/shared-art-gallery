@@ -1,6 +1,6 @@
 # Design — propostas visuais
 
-**Status:** WORKING HYPOTHESIS. Este é um design exploratório. Ele não muda nenhuma decisão registrada em `docs/decisions/`. A única exceção é a regra de rótulos de autoria, decidida pela owner (ver abaixo).
+**Status:** WORKING HYPOTHESIS. Este é um design exploratório. Ele não muda decisões por conta própria: os pontos marcados como DECIDED abaixo foram decididos pela owner e estão registrados em `docs/decisions/` ou em `REQUIREMENTS.md`.
 
 Os nomes que aparecem nas telas ("Ana", "[apelido]") são exemplos. Nomes reais e apelidos ficam na configuração do app, fora do repositório.
 
@@ -22,9 +22,9 @@ Os nomes que aparecem nas telas ("Ana", "[apelido]") são exemplos. Nomes reais 
 ## O que é decisão e o que é proposta
 
 - **DECIDED** — rótulos de autoria (seção própria abaixo).
+- **DECIDED** — tela: Raspberry Pi Touch Display 2 (DSI, 1280×720 em paisagem). Ver [ADR-005](../decisions/ADR-005-touch-display-2-dsi.md).
 - **WORKING HYPOTHESIS** — telas, tokens visuais, regras de exibição e direção do objeto. Servem de base para implementar e revisar.
 - **OPEN, mas o design assume uma opção:**
-  - Tela: o design usa o Raspberry Pi Touch Display 2 (DSI, 1280×720 girada). O ADR-002 aponta para HDMI. A troca foi sugerida na [revisão externa](../reviews/2026-12-16-validacao-independente-claude.md) e depende de decisão da owner.
   - Acesso: o design usa login por e-mail com link, sem senha. O modelo de autenticação continua OPEN.
   - Backend: o design não depende de um provedor específico.
 
