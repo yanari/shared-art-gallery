@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Entrar</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3A4BE0}a:hover{color:#2A37B0}
+</style>
+</helmet>
+<main style="width: 390px; height: 844px; box-sizing: border-box; padding: 72px 28px 40px; background: #F7F7FA; font-family: Inter, system-ui, sans-serif; color: #16181D; display: flex; flex-direction: column; gap: 32px">
+  <div style="display: flex; flex-direction: column; align-items: center; gap: 0">
+    <div aria-hidden="true" style="position: relative; width: 168px; height: 112px; border-radius: 30px; background: #A9D9C6; box-shadow: inset 0 -5px 0 rgba(0,0,0,0.07)">
+      <div style="position: absolute; left: 22px; top: 14px; width: 124px; height: 72px; border-radius: 14px; background: #2A2E36"></div>
+      <div style="position: absolute; left: 28px; top: 18px; width: 112px; height: 64px; border-radius: 10px; background: #24283A; display: flex; align-items: center; justify-content: center">
+        <div style="display: grid; grid-template-columns: repeat(5, 6px); grid-auto-rows: 6px">
+          <div></div><div style="background: #FF6B5B"></div><div></div><div style="background: #FF6B5B"></div><div></div>
+          <div style="background: #FF6B5B"></div><div style="background: #FF6B5B"></div><div style="background: #FF6B5B"></div><div style="background: #FF6B5B"></div><div style="background: #FF6B5B"></div>
+          <div></div><div style="background: #FF6B5B"></div><div style="background: #FF6B5B"></div><div style="background: #FF6B5B"></div><div></div>
+          <div></div><div></div><div style="background: #FF6B5B"></div><div></div><div></div>
+        </div>
+      </div>
+      <div style="position: absolute; left: 76px; top: 91px; width: 16px; height: 16px; border-radius: 50%; background: #2A2E36"></div>
+    </div>
+    <div aria-hidden="true" style="width: 120px; display: flex; justify-content: space-between">
+      <div style="width: 20px; height: 12px; border-radius: 0 0 6px 6px; background: #2A2E36"></div>
+      <div style="width: 20px; height: 12px; border-radius: 0 0 6px 6px; background: #2A2E36"></div>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-direction: column; gap: 10px; text-align: center">
+    <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; line-height: 1.1; font-weight: 700">Nossa galeria</h1>
+    <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4F5560">Só as duas pessoas da galeria entram aqui. Sem senha: você recebe um link por e-mail.</p>
+  </div>
+
+  <form style="display: flex; flex-direction: column; gap: 14px">
+    <label for="email" style="font-size: 14px; font-weight: 600">E-mail</label>
+    <input id="email" type="email" placeholder="voce@exemplo.com" style="height: 52px; box-sizing: border-box; padding: 0 16px; border-radius: 14px; border: 1.5px solid #C9CED8; background: #FFFFFF; font-size: 16px; font-family: inherit; color: #16181D">
+    <a href="App-Galeria.dc.html" style="height: 52px; border-radius: 14px; background: #3A4BE0; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none; display: flex; align-items: center; justify-content: center">Enviar link de acesso</a>
+  </form>
+
+  <p style="margin: auto 0 0; font-size: 13px; line-height: 1.5; color: #5C6270; text-align: center">A galeria não tem chat nem notificações. Ela só guarda e mostra o que vocês enviam.</p>
+</main>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

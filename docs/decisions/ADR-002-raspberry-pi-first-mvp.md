@@ -1,6 +1,6 @@
 # ADR-002: Raspberry Pi 3B as Leading MVP Platform
 
-- **Status:** WORKING HYPOTHESIS (not a final hardware lock)
+- **Status:** SUPERSEDED in part by [ADR-005](ADR-005-touch-display-2-dsi.md) (display choice). Raspberry Pi 3B remains the WORKING HYPOTHESIS platform.
 - **Date:** 2026-12-16
 
 ## Context

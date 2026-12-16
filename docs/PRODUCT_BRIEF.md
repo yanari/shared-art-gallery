@@ -30,7 +30,7 @@ Supported content: photographs, conventional illustrations and images, freehand 
 - Relatively small bedroom; device may sit near a television or on a desk among decorative objects.
 - Approximate viewing distance from bed: 2 metres.
 - Horizontal orientation is acceptable.
-- 7-inch display currently leads; 6 inches remains worth comparing.
+- Display: 7-inch Raspberry Pi Touch Display 2, landscape (DECIDED, [ADR-005](decisions/ADR-005-touch-display-2-dsi.md)).
 - The object should have its own visual identity and considered finish, not look like a bare tablet on a stand.
 
 ## 6. Industrial design exploration

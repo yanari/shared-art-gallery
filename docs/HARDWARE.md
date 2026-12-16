@@ -7,7 +7,7 @@
 | Component | Status | Notes |
 |---|---|---|
 | Raspberry Pi 3B | Owned | Leading compute candidate. Full-size HDMI; 2.4 GHz Wi-Fi. Verify board revision and power supply. |
-| ESP8266 NodeMCU | Owned | Not the leading controller for the full-colour 6–7 inch HDMI gallery. |
+| ESP8266 NodeMCU | Owned | Not used: the gallery runs on the Pi with a 7-inch DSI display. |
 | 2.8-inch TFT LCD Shield | Owned | Controller/interface unknown; possibly useful for a small prototype. |
 | RFID RC522 + key fob | Owned | Not part of product direction; do not integrate. |
 | 4-channel relay module | Owned | No planned use. Do not assume it is appropriate for backlight control. |
@@ -18,9 +18,7 @@ No Arduino board has been confirmed.
 
 ## Display direction
 
-Leading candidate: colour IPS LCD, HDMI preferred, horizontal, 7 inches leading (6 inches still under consideration), at least 800×480 with 1024×600 desirable, wide viewing angles, good image quality for photos/illustrations, and **documented actual backlight-off capability**.
-
-Do not order based on size/resolution alone.
+**DECIDED ([ADR-005](decisions/ADR-005-touch-display-2-dsi.md)):** Raspberry Pi Touch Display 2, 7", DSI, rotated to 1280×720 landscape, powered from the Pi's GPIO 5 V. The 6-inch option and HDMI displays are no longer candidates. Real backlight-off behavior is still unvalidated and must be tested on arrival, before cutting the enclosure.
 
 ## Critical backlight requirement
 
@@ -38,7 +36,7 @@ Test Pi on an existing TV/monitor before buying a display. Confirm power, boot, 
 
 ## Enclosure constraints
 
-Do not finalize dimensions until display measurements/mounting holes, Pi and connector access, power/HDMI cable routing, backlight-control components, ventilation, and service access are known.
+Do not finalize dimensions until display measurements/mounting holes, Pi and connector access, power and DSI ribbon routing, backlight-control components, ventilation, and service access are known.
 
 Soft Box, Prism, Retro TV, and Pixel Glass remain design directions. Retro TV + Soft Box may provide useful internal volume, but no form is final.
 
@@ -47,7 +45,7 @@ Soft Box, Prism, Retro TV, and Pixel Glass remain design directions. Retro TV + 
 - [ ] Identify exact Pi model/revision.
 - [ ] Test Pi boot and HDMI output.
 - [ ] Test Wi-Fi at intended location.
-- [ ] Shortlist 6-inch and 7-inch IPS displays.
+- [x] Choose display (Touch Display 2, ADR-005).
 - [ ] Verify manufacturer backlight-control documentation.
 - [ ] Test backlight off/on while Pi stays powered.
 - [ ] Check brightness/viewing angles at about 2 m.

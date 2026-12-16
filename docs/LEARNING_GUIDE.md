@@ -37,7 +37,7 @@ The owner may ask other models for independent reviews. Include relevant product
 | Area | Practical checkpoint |
 |---|---|
 | React gallery | Add a UI state and explain its lifecycle |
-| Canvas drawing | Change brush size/color and explain pointer coordinates |
+| Canvas resize/crop | Explain how the normalized crop maps to canvas pixels, and why pixel art disables smoothing |
 | API/storage | Trace an upload from UI to stored asset |
 | Linux kiosk | Find the player process and explain startup |
 | Synchronization | Simulate offline mode and explain retry behavior |
