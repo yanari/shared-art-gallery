@@ -22,6 +22,7 @@ Os nomes que aparecem nas telas ("Ana", "[apelido]") são exemplos. Nomes reais 
 ## O que é decisão e o que é proposta
 
 - **DECIDED** — rótulos de autoria (seção própria abaixo).
+- **DECIDED** — imagens: original reduzido + recorte normalizado + versão para a tela derivada. Ver [ADR-006](../decisions/ADR-006-image-pipeline.md).
 - **DECIDED** — tela: Raspberry Pi Touch Display 2 (DSI, 1280×720 em paisagem). Ver [ADR-005](../decisions/ADR-005-touch-display-2-dsi.md).
 - **WORKING HYPOTHESIS** — telas, tokens visuais, regras de exibição e direção do objeto. Servem de base para implementar e revisar.
 - **OPEN, mas o design assume uma opção:**
@@ -40,7 +41,7 @@ Os nomes que aparecem nas telas ("Ana", "[apelido]") são exemplos. Nomes reais 
 
 1. **Entrar** — só e-mail, sem senha: o link de acesso chega por e-mail. Só as duas pessoas entram.
 2. **Galeria** — cumprimenta quem entrou ("Oi, Ana."). Filtros: Todos, Fotos, Ilustrações, Bilhetes, Pixel art. Cartões em duas colunas: miniatura 16:9, tipo, rótulo de autoria e botão de ocultar. Item oculto continua na lista, esmaecido, com "Mostrar".
-3. **Enviar** — "Enviando como {nome}". Prévia 16:9 na proporção exata da tela do dispositivo. O tipo escolhido (Foto, Ilustração, Bilhete, Pixel art) muda a dica; os cantos de recorte aparecem só em fotos. O celular reduz a imagem para 1280 × 720 antes do envio.
+3. **Enviar** — "Enviando como {nome}". Prévia 16:9 na proporção exata da tela do dispositivo. O tipo escolhido (Foto, Ilustração, Bilhete, Pixel art) muda a dica; os cantos de recorte aparecem só em fotos. O celular gera o original reduzido (até 2048 px; pixel art em PNG no tamanho original), o recorte normalizado e a versão para a tela, um arquivo derivado. Ver [ADR-006](../decisions/ADR-006-image-pipeline.md). O texto "reduzida para 1280×720" em `screens/06` e `source/App-Enviar.dc.html` está desatualizado.
 4. **Agora na galeria** — só leitura. Mostra o item atual num desenho do dispositivo, o estado ("Tela acesa" ou "Tela apagada · noite") e os itens exibidos antes. Não envia nada e não avisa ninguém.
 
 As telas 2–4 têm barra inferior com Galeria, Enviar e Agora.
@@ -60,7 +61,7 @@ Implementação sugerida: guardar só o nome de exibição real de cada usuário
 - Foto: preenche a tela (cover); o recorte é escolhido no upload.
 - Ilustração ou desenho: aparece inteiro (contain), sobre fundo cor de papel.
 - Bilhete manuscrito: aparece inteiro; letras com ~10% da altura da tela, ou seja, 3–4 linhas curtas.
-- Pixel art: ampliação por fator inteiro, sem suavização (`image-rendering: pixelated`), centralizada sobre cor sólida.
+- Pixel art: ampliação pelo maior fator inteiro que cabe na área segura, sem suavização, centralizada sobre cor sólida. A ampliação já vem na versão para a tela (ADR-006); o player mantém `image-rendering: pixelated` como proteção.
 - Item novo: entra na próxima troca depois da sincronização, tem peso 3× por 72 horas e usa uma revelação lenta (~4 s) só na primeira aparição. Sem badge, som ou contador.
 - Rotação: 3–5 minutos por item, configurável; sorteio tipo baralho, para nada repetir antes de todos passarem.
 
