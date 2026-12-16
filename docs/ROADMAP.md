@@ -19,7 +19,7 @@ AI can accelerate scaffolding, implementation, explanations, debugging, and docu
 |---|---|---|---|
 | 1 | Hardware/environment validation | Pi boots, HDMI and Wi-Fi tested, display candidate investigated | Linux, Pi, HDMI, processes |
 | 2 | Web app foundation | React/TypeScript app, gallery UI, data model | Components, state, data modeling |
-| 3 | Contributions | Image upload, simple drawing, persistent shared gallery | APIs, storage, Canvas API |
+| 3 | Contributions | Image upload with crop (drawings as photos of paper), persistent shared gallery | APIs, storage, Canvas API (resize/crop) |
 | 4 | Display player | Kiosk player and local gallery rendering | Chromium kiosk, filesystem, startup |
 | 5 | Sync/offline | Asset downloader, local manifest, retry/recovery | Offline-first, idempotency, errors |
 | 6 | Physical integration | Display, Pi, backlight control, enclosure prototype | Power, electronics, GPIO/PWM if applicable |
@@ -31,7 +31,7 @@ AI can accelerate scaffolding, implementation, explanations, debugging, and docu
 |---|---:|
 | Pi and display validation | 3–6 h |
 | App foundation and gallery UI | 4–7 h |
-| Upload and drawing | 5–8 h |
+| Upload with crop and derived screen version | 4–6 h |
 | Backend and storage integration | 3–6 h |
 | Player and playlist | 4–6 h |
 | Local sync and offline cache | 5–8 h |
@@ -39,7 +39,7 @@ AI can accelerate scaffolding, implementation, explanations, debugging, and docu
 | Backlight integration and testing | 3–8 h |
 | Enclosure prototype and assembly | 5–10 h |
 | Final tests and fixes | 4–6 h |
-| **Total** | **39–70 h** |
+| **Total** | **38–68 h** |
 
 The working planning target is 42–56 hours. Range is wide because hardware integration is not validated.
 
@@ -54,10 +54,10 @@ The working planning target is 42–56 hours. Range is wide because hardware int
 ## Delivery tiers
 
 ### Tier A — must work by day 7
-Mobile contribution app; image upload; basic drawing; shared gallery; automatic rotation; Pi playback; local cache/offline playback; genuine backlight-off if a validated display/control path is available; safe functional enclosure even if finish is temporary.
+Mobile contribution app; image upload with crop (drawings as photos of paper); shared gallery; automatic rotation; Pi playback; local cache/offline playback; genuine backlight-off if a validated display/control path is available; safe functional enclosure even if finish is temporary.
 
 ### Tier B — desirable
-Refined visual design, better drawing tools, polished transitions/cadence, cleaner enclosure, better diagnostics.
+In-app freehand drawing editor (**first improvement after delivery**, owner decision 2026-12-16); refined visual design, polished transitions/cadence, cleaner enclosure, better diagnostics.
 
 ### Tier C — later
 Pixel-art editor, collections, advanced animation, sophisticated playlist scheduling, remote device administration.
@@ -75,7 +75,7 @@ Pixel-art editor, collections, advanced animation, sophisticated playlist schedu
 
 - [ ] Contributions can be added from a phone.
 - [ ] Gallery persists remotely.
-- [ ] A freehand drawing can be saved.
+- [ ] A photo of a paper drawing can be uploaded and displayed.
 - [ ] Pi launches player on boot.
 - [ ] Cached gallery plays offline.
 - [ ] New contributions sync online.

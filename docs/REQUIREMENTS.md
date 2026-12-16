@@ -8,7 +8,7 @@
 |---|---|---|
 | FR-01 | Two contributors can access a mobile-friendly web app. | DECIDED |
 | FR-02 | A contributor can add an image or photograph. | DECIDED |
-| FR-03 | A contributor can create a freehand drawing. | DECIDED |
+| FR-03 | MVP: a contributor can add a freehand drawing as a photo of the paper drawing (same flow as FR-02). The in-app drawing editor is the first improvement after delivery. | DECIDED (owner, 2026-12-16; editor moved out of MVP) |
 | FR-04 | Contributions are stored in a shared gallery. | DECIDED |
 | FR-05 | Display automatically rotates through content. | DECIDED |
 | FR-06 | Locally cached content plays without internet. | DECIDED |
@@ -31,14 +31,14 @@
 
 ## Explicitly out of scope for MVP
 
-Chat/instant messaging; push notifications/inbox/toasts; voice; RFID/NFC; weather/clock/dashboard; likes/comments/public profiles/social feed; real-time collaborative drawing; complex image editor; elaborate animations; remote monitoring/administration unless a concrete deployment issue justifies it.
+Chat/instant messaging; push notifications/inbox/toasts; voice; RFID/NFC; weather/clock/dashboard; likes/comments/public profiles/social feed; real-time collaborative drawing; in-app drawing editor (first post-delivery improvement, see FR-03); pixel-art editor; complex image editor; elaborate animations; remote monitoring/administration unless a concrete deployment issue justifies it.
 
 ## Acceptance criteria
 
 ### Contribution
 - Phone user can open app and add an image.
 - Upload persists and appears in the shared gallery.
-- A simple freehand drawing can be created and saved.
+- A photo of a paper drawing can be uploaded and is shown whole (contain) on paper background.
 - App gives clear success/failure feedback.
 
 ### Playback
