@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Retro TV × Soft Box</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#3A4BE0}a:hover{color:#2A37B0}
+</style>
+</helmet>
+<div style="width: 1440px; height: 980px; box-sizing: border-box; padding: 56px 64px; background: #F3F4F7; font-family: Inter, system-ui, sans-serif; color: #16181D; display: flex; flex-direction: column; gap: 36px">
+  <header style="display: flex; justify-content: space-between; align-items: flex-end; gap: 48px">
+    <div style="display: flex; flex-direction: column; gap: 10px; max-width: 820px">
+      <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #3A4BE0">Direção recomendada para 7 dias</p>
+      <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 52px; line-height: 1.05; font-weight: 700">Retro TV × Soft Box</h1>
+      <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #4F5560">Corpo opaco em MDF cortado a laser, moldura de cantos arredondados no estilo tubo e tampa traseira parafusada. A forma esconde bordas da tela, cabos e LEDs.</p>
+    </div>
+    <p style="margin: 0; font-size: 13px; line-height: 1.5; color: #4F5560; text-align: right; max-width: 280px">Desenho proporcional, 2 px = 1 mm. Medidas externas são estimativa; refazer com o desenho mecânico oficial.</p>
+  </header>
+
+  <section style="display: flex; align-items: flex-end; justify-content: space-between; gap: 32px">
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; align-items: flex-start; gap: 14px">
+        <div style="display: flex; flex-direction: column; align-items: center">
+          <sc-if value="{{ antenna }}" hint-placeholder-val="{{ true }}">
+            <div aria-hidden="true" style="position: relative; width: 200px; height: 56px">
+              <div style="position: absolute; left: 44px; bottom: 0; width: 4px; height: 70px; background: {{ bezel }}; border-radius: 2px; transform-origin: bottom center; transform: rotate(-28deg)"></div>
+              <div style="position: absolute; right: 44px; bottom: 0; width: 4px; height: 70px; background: {{ bezel }}; border-radius: 2px; transform-origin: bottom center; transform: rotate(28deg)"></div>
+              <div style="position: absolute; left: 84px; bottom: -6px; width: 32px; height: 14px; background: {{ bezel }}; border-radius: 8px 8px 0 0"></div>
+            </div>
+          </sc-if>
+          <div style="position: relative; width: 460px; height: 300px; background: {{ body }}; border-radius: 44px; box-shadow: inset 0 -6px 0 rgba(0,0,0,0.08)">
+            <div style="position: absolute; left: 60px; top: 40px; width: 339px; height: 192px; background: {{ bezel }}; border-radius: 30px"></div>
+            <div style="position: absolute; left: 74px; top: 48px; width: 311px; height: 176px; background: {{ screenBg }}; border-radius: 22px; overflow: hidden; display: flex; align-items: center; justify-content: center">
+              <sc-if value="{{ showArt }}" hint-placeholder-val="{{ true }}">
+                <div aria-hidden="true" style="display: grid; grid-template-columns: repeat(11, 12px); grid-auto-rows: 12px">
+                  <sc-for list="{{ pixels }}" as="px" hint-placeholder-count="99">
+                    <div style="background: {{ px.color }}"></div>
+                  </sc-for>
+                </div>
+              </sc-if>
+            </div>
+            <div style="position: absolute; left: 0; right: 0; top: 240px; display: flex; justify-content: center; align-items: center; gap: 22px">
+              <div aria-hidden="true" style="display: flex; gap: 6px">
+                <div style="width: 6px; height: 26px; border-radius: 3px; background: {{ bezel }}; opacity: 0.55"></div>
+                <div style="width: 6px; height: 26px; border-radius: 3px; background: {{ bezel }}; opacity: 0.55"></div>
+                <div style="width: 6px; height: 26px; border-radius: 3px; background: {{ bezel }}; opacity: 0.55"></div>
+                <div style="width: 6px; height: 26px; border-radius: 3px; background: {{ bezel }}; opacity: 0.55"></div>
+              </div>
+              <div aria-hidden="true" style="width: 34px; height: 34px; border-radius: 50%; background: {{ bezel }}; display: flex; align-items: center; justify-content: center">
+                <div style="width: 4px; height: 14px; border-radius: 2px; background: {{ body }}; transform: rotate(35deg)"></div>
+              </div>
+              <div aria-hidden="true" style="display: flex; gap: 6px">
+                <div style="width: 6px; height: 26px; border-radius: 3px; background: {{ bezel }}; opacity: 0.55"></div>
+                <div style="width: 6px; height: 26px; border-radius: 3px; background: {{ bezel }}; opacity: 0.55"></div>
+                <div style="width: 6px; height: 26px; border-radius: 3px; background: {{ bezel }}; opacity: 0.55"></div>
+                <div style="width: 6px; height: 26px; border-radius: 3px; background: {{ bezel }}; opacity: 0.55"></div>
+              </div>
+            </div>
+          </div>
+          <div aria-hidden="true" style="width: 360px; display: flex; justify-content: space-between">
+            <div style="width: 54px; height: 40px; background: {{ bezel }}; border-radius: 0 0 14px 14px"></div>
+            <div style="width: 54px; height: 40px; background: {{ bezel }}; border-radius: 0 0 14px 14px"></div>
+          </div>
+        </div>
+        <div style="align-self: flex-end; height: 340px; display: flex; align-items: center; gap: 8px">
+          <div aria-hidden="true" style="width: 10px; height: 340px; border-top: 1.5px solid #8A909B; border-bottom: 1.5px solid #8A909B; position: relative"><div style="position: absolute; left: 4px; top: 0; bottom: 0; width: 1.5px; background: #8A909B"></div></div>
+          <span style="font-size: 13px; color: #4F5560; writing-mode: vertical-rl">170 mm</span>
+        </div>
+      </div>
+      <div style="width: 460px; display: flex; flex-direction: column; gap: 6px">
+        <div aria-hidden="true" style="height: 10px; border-left: 1.5px solid #8A909B; border-right: 1.5px solid #8A909B; position: relative"><div style="position: absolute; left: 0; right: 0; top: 4px; height: 1.5px; background: #8A909B"></div></div>
+        <span style="font-size: 13px; color: #4F5560; text-align: center">230 mm</span>
+      </div>
+      <figcaption style="font-size: 15px; font-weight: 600">Frente · abertura de 155,5 × 88 mm</figcaption>
+    </figure>
+
+    <figure style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px">
+      <div style="display: flex; flex-direction: column; align-items: center">
+        <div style="position: relative; width: 210px; height: 300px; background: {{ body }}; border-radius: 18px 44px 44px 18px; box-shadow: inset 0 -6px 0 rgba(0,0,0,0.08)">
+          <div style="position: absolute; left: 0; top: 40px; width: 8px; height: 192px; background: {{ bezel }}; border-radius: 4px"></div>
+          <div aria-hidden="true" style="position: absolute; right: 22px; top: 36px; display: flex; flex-direction: column; gap: 8px">
+            <div style="width: 26px; height: 5px; border-radius: 3px; background: {{ bezel }}; opacity: 0.4"></div>
+            <div style="width: 26px; height: 5px; border-radius: 3px; background: {{ bezel }}; opacity: 0.4"></div>
+            <div style="width: 26px; height: 5px; border-radius: 3px; background: {{ bezel }}; opacity: 0.4"></div>
+          </div>
+        </div>
+        <div aria-hidden="true" style="width: 160px; display: flex; justify-content: space-between">
+          <div style="width: 40px; height: 40px; background: {{ bezel }}; border-radius: 0 0 14px 14px"></div>
+          <div style="width: 40px; height: 40px; background: {{ bezel }}; border-radius: 0 0 14px 14px"></div>
+        </div>
+      </div>
+      <div style="width: 210px; display: flex; flex-direction: column; gap: 6px">
+        <div aria-hidden="true" style="height: 10px; border-left: 1.5px solid #8A909B; border-right: 1.5px solid #8A909B; position: relative"><div style="position: absolute; left: 0; right: 0; top: 4px; height: 1.5px; background: #8A909B"></div></div>
+        <span style="font-size: 13px; color: #4F5560; text-align: center">100–110 mm</span>
+      </div>
+      <figcaption style="font-size: 15px; font-weight: 600; text-align: center">Lateral · tela + Pi atrás</figcaption>
+    </figure>
+
+    <figure style="margin: 0; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; flex-direction: column; align-items: center">
+        <div style="position: relative; width: 460px; height: 300px; background: {{ body }}; border-radius: 44px; box-shadow: inset 0 -6px 0 rgba(0,0,0,0.08)">
+          <div style="position: absolute; left: 36px; top: 30px; right: 36px; bottom: 30px; border: 2px solid {{ bezel }}; border-radius: 28px; opacity: 0.35"></div>
+          <div aria-hidden="true" style="position: absolute; left: 50px; top: 44px; width: 12px; height: 12px; border-radius: 50%; background: {{ bezel }}"></div>
+          <div aria-hidden="true" style="position: absolute; right: 50px; top: 44px; width: 12px; height: 12px; border-radius: 50%; background: {{ bezel }}"></div>
+          <div aria-hidden="true" style="position: absolute; left: 50px; bottom: 44px; width: 12px; height: 12px; border-radius: 50%; background: {{ bezel }}"></div>
+          <div aria-hidden="true" style="position: absolute; right: 50px; bottom: 44px; width: 12px; height: 12px; border-radius: 50%; background: {{ bezel }}"></div>
+          <div aria-hidden="true" style="position: absolute; left: 110px; right: 110px; top: 62px; display: flex; flex-direction: column; gap: 10px">
+            <div style="height: 8px; border-radius: 4px; background: {{ bezel }}; opacity: 0.5"></div>
+            <div style="height: 8px; border-radius: 4px; background: {{ bezel }}; opacity: 0.5"></div>
+            <div style="height: 8px; border-radius: 4px; background: {{ bezel }}; opacity: 0.5"></div>
+            <div style="height: 8px; border-radius: 4px; background: {{ bezel }}; opacity: 0.5"></div>
+            <div style="height: 8px; border-radius: 4px; background: {{ bezel }}; opacity: 0.5"></div>
+          </div>
+          <div style="position: absolute; left: 0; right: 0; bottom: 48px; display: flex; flex-direction: column; align-items: center; gap: 8px">
+            <div aria-hidden="true" style="width: 40px; height: 18px; border-radius: 9px 9px 0 0; background: {{ bezel }}"></div>
+            <span style="font-size: 12px; font-weight: 500; color: {{ rearInk }}">1 cabo de energia</span>
+          </div>
+        </div>
+        <div aria-hidden="true" style="width: 360px; display: flex; justify-content: space-between">
+          <div style="width: 54px; height: 40px; background: {{ bezel }}; border-radius: 0 0 14px 14px"></div>
+          <div style="width: 54px; height: 40px; background: {{ bezel }}; border-radius: 0 0 14px 14px"></div>
+        </div>
+      </div>
+      <div style="height: 30px"></div>
+      <figcaption style="font-size: 15px; font-weight: 600">Traseira · tampa com 4 parafusos, grade de saída de ar</figcaption>
+    </figure>
+  </section>
+
+  <section style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px">
+    <div style="background: #FFFFFF; border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+      <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4F5560">Tela</p>
+      <p style="margin: 0; font-size: 15px; line-height: 1.45">Touch Display 2, 7", girada para 1280×720. Abertura igual à área visível oficial.</p>
+    </div>
+    <div style="background: #FFFFFF; border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+      <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4F5560">Material</p>
+      <p style="margin: 0; font-size: 15px; line-height: 1.45">Corpo em MDF 6 mm com encaixes. Moldura frontal em MDF 3 mm.</p>
+    </div>
+    <div style="background: #FFFFFF; border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+      <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4F5560">Ar</p>
+      <p style="margin: 0; font-size: 15px; line-height: 1.45">Entrada discreta na base, saída pela grade traseira superior.</p>
+    </div>
+    <div style="background: #FFFFFF; border-radius: 16px; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px">
+      <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4F5560">Noite</p>
+      <p style="margin: 0; font-size: 15px; line-height: 1.45">Corpo opaco: nenhum LED do Pi ou da placa da tela vaza com o backlight apagado.</p>
+    </div>
+  </section>
+
+  <section style="display: flex; align-items: center; gap: 28px">
+    <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4F5560">Acabamentos</p>
+    <div style="display: flex; align-items: center; gap: 10px"><div style="width: 28px; height: 28px; border-radius: 50%; background: #A9D9C6"></div><span style="font-size: 15px">Menta</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><div style="width: 28px; height: 28px; border-radius: 50%; background: #C8C1EA"></div><span style="font-size: 15px">Lavanda</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><div style="width: 28px; height: 28px; border-radius: 50%; background: #E7DCC9"></div><span style="font-size: 15px">Areia</span></div>
+    <div style="display: flex; align-items: center; gap: 10px"><div style="width: 28px; height: 28px; border-radius: 50%; background: #3A3E46"></div><span style="font-size: 15px">Grafite</span></div>
+    <p style="margin: 0 0 0 auto; font-size: 14px; color: #4F5560">Primer e duas demãos de spray, ou revestimento de tecido para o toque Soft Box.</p>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"finish":{"editor":"enum","options":["Menta","Lavanda","Areia","Grafite"],"default":"Menta","section":"Objeto"},"night":{"editor":"boolean","default":false,"section":"Objeto"},"antenna":{"editor":"boolean","default":false,"section":"Objeto"},"$preview":{"width":1440,"height":980}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const finishes = {
+      Menta: { body: '#A9D9C6', bezel: '#2A2E36', rearInk: '#16181D' },
+      Lavanda: { body: '#C8C1EA', bezel: '#2A2E36', rearInk: '#16181D' },
+      Areia: { body: '#E7DCC9', bezel: '#2A2E36', rearInk: '#16181D' },
+      Grafite: { body: '#3A3E46', bezel: '#17191D', rearInk: '#F3F4F7' }
+    };
+    const f = finishes[this.props.finish ?? 'Menta'] || finishes.Menta;
+    const night = this.props.night ?? false;
+    const shape = [
+      '01110001110',
+      '11111011111',
+      '11111111111',
+      '11111111111',
+      '01111111110',
+      '00111111100',
+      '00011111000',
+      '00001110000',
+      '00000100000'
+    ];
+    const pixels = [];
+    shape.forEach((row, r) => {
+      row.split('').forEach((c, i) => {
+        let color = 'transparent';
+        if (c === '1') color = (r === 1 && i === 1) || (r === 2 && i === 1) ? '#FFD3CC' : '#FF6B5B';
+        pixels.push({ color });
+      });
+    });
+    return {
+      body: f.body,
+      bezel: f.bezel,
+      rearInk: f.rearInk,
+      screenBg: night ? '#050506' : '#24283A',
+      showArt: !night,
+      antenna: this.props.antenna ?? false,
+      pixels
+    };
+  }
+}
+</script>
+</body>
+</html>
