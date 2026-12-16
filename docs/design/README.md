@@ -40,11 +40,20 @@ Os nomes que aparecem nas telas ("Ana", "[apelido]") são exemplos. Nomes reais 
 ## Telas do app e comportamento
 
 1. **Entrar** — só e-mail, sem senha: o link de acesso chega por e-mail. Só as duas pessoas entram.
-2. **Galeria** — cumprimenta quem entrou ("Oi, Ana."). Filtros: Todos, Fotos, Ilustrações, Bilhetes, Pixel art. Cartões em duas colunas: miniatura 16:9, tipo, rótulo de autoria e botão de ocultar. Item oculto continua na lista, esmaecido, com "Mostrar".
+2. **Galeria** — cumprimenta quem entrou ("Oi, Ana."). Filtros: Todos, Fotos, Ilustrações, Bilhetes, Pixel art. Cartões em duas colunas: miniatura 16:9, tipo, rótulo de autoria e botão de ocultar. O botão só aparece em itens que a pessoa pode ocultar (FR-13): os que ela enviou, ou qualquer item se ela tem o objeto no quarto. Item oculto continua na lista, esmaecido, com "Mostrar".
 3. **Enviar** — "Enviando como {nome}". Prévia 16:9 na proporção exata da tela do dispositivo. O tipo escolhido (Foto, Ilustração, Bilhete, Pixel art) muda a dica; os cantos de recorte aparecem só em fotos. O celular gera o original reduzido (até 2048 px; pixel art em PNG no tamanho original), o recorte normalizado e a versão para a tela, um arquivo derivado. Ver [ADR-006](../decisions/ADR-006-image-pipeline.md). O texto "reduzida para 1280×720" em `screens/06` e `source/App-Enviar.dc.html` está desatualizado.
-4. **Agora na galeria** — só leitura. Mostra o item atual num desenho do dispositivo, o estado ("Tela acesa" ou "Tela apagada · noite") e os itens exibidos antes. Não envia nada e não avisa ninguém.
+4. **Agora na galeria** — **fora do MVP** (owner, 16/12/2026). Fica registrada como ideia futura: mostraria o item atual e os anteriores, sem estado da tela. Só volta depois de combinar com quem tem o objeto no quarto, porque expõe o que acontece lá. Exigiria um fluxo novo do dispositivo para o backend, que a arquitetura do MVP não tem.
 
-As telas 2–4 têm barra inferior com Galeria, Enviar e Agora.
+No MVP, as telas 2 e 3 têm barra inferior só com Galeria e Enviar. As imagens `screens/05–07` e os arquivos em `source/` ainda mostram a aba Agora: estão desatualizados nesse ponto.
+
+## Ocultar itens
+
+**DECIDED** pela owner em 16/12/2026 (FR-13).
+
+- Cada pessoa oculta e mostra de novo o que ela mesma enviou.
+- Quem tem o objeto no quarto pode ocultar e mostrar qualquer item.
+
+Implementação sugerida: um campo no perfil marca quem tem o objeto. Uma política RLS só deixa mudar `hidden` se a pessoa é a autora do item ou tem essa marca. O cliente esconde o botão quando a pessoa não pode ocultar, mas quem garante a regra é o banco.
 
 ## Rótulos de autoria
 
@@ -77,4 +86,3 @@ Implementação sugerida: guardar só o nome de exibição real de cada usuário
 
 - "Nossa galeria", na tela de entrada, é um título provisório.
 - Miniaturas marcadas "Foto" representam fotos reais.
-- Quem pode ocultar o item de quem ainda não foi decidido.

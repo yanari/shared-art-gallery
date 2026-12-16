@@ -18,6 +18,7 @@
 | FR-10 | System recovers from temporary network/service interruptions. | OPEN implementation |
 | FR-11 | Initial gallery can be curated before delivery. | DECIDED |
 | FR-12 | Each contributor sees their own items labeled with their own display name and the other contributor's items labeled with a configurable affectionate nickname. Real names and the nickname live in app configuration, never in this repository. See [design](design/README.md). | DECIDED (owner, 2026-12-16) |
+| FR-13 | Each contributor can hide (and unhide) the items they uploaded. The contributor who keeps the device in their room can hide any item. Hidden items stop playing on the device but remain in the app list. | DECIDED (owner, 2026-12-16) |
 
 ## Non-functional requirements
 
@@ -31,7 +32,7 @@
 
 ## Explicitly out of scope for MVP
 
-Chat/instant messaging; push notifications/inbox/toasts; voice; RFID/NFC; weather/clock/dashboard; likes/comments/public profiles/social feed; real-time collaborative drawing; in-app drawing editor (first post-delivery improvement, see FR-03); pixel-art editor; complex image editor; elaborate animations; remote monitoring/administration unless a concrete deployment issue justifies it.
+Chat/instant messaging; push notifications/inbox/toasts; voice; RFID/NFC; weather/clock/dashboard; likes/comments/public profiles/social feed; real-time collaborative drawing; in-app drawing editor (first post-delivery improvement, see FR-03); pixel-art editor; "Agora na galeria" (now playing) screen or any device-state reporting to the app; complex image editor; elaborate animations; remote monitoring/administration unless a concrete deployment issue justifies it.
 
 ## Acceptance criteria
 

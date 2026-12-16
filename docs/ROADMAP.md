@@ -60,7 +60,7 @@ Mobile contribution app; image upload with crop (drawings as photos of paper); s
 In-app freehand drawing editor (**first improvement after delivery**, owner decision 2026-12-16); refined visual design, polished transitions/cadence, cleaner enclosure, better diagnostics.
 
 ### Tier C — later
-Pixel-art editor, collections, advanced animation, sophisticated playlist scheduling, remote device administration.
+Pixel-art editor, "Agora na galeria" now-playing screen (only after agreeing with the person who keeps the device; no screen on/off state), collections, advanced animation, sophisticated playlist scheduling, remote device administration.
 
 ## Schedule protection
 
