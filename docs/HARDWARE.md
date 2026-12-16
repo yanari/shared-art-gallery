@@ -7,7 +7,7 @@
 | Component | Status | Notes |
 |---|---|---|
 | Raspberry Pi 3B | Owned | Leading compute candidate. Full-size HDMI; 2.4 GHz Wi-Fi. Verify board revision and power supply. |
-| ESP8266 NodeMCU | Owned | Not the leading controller for the full-colour 6–7 inch HDMI gallery. |
+| ESP8266 NodeMCU | Owned | Not used: the gallery runs on the Pi with a 7-inch DSI display. |
 | 2.8-inch TFT LCD Shield | Owned | Controller/interface unknown; possibly useful for a small prototype. |
 | RFID RC522 + key fob | Owned | Not part of product direction; do not integrate. |
 | 4-channel relay module | Owned | No planned use. Do not assume it is appropriate for backlight control. |
@@ -36,7 +36,7 @@ Test Pi on an existing TV/monitor before buying a display. Confirm power, boot, 
 
 ## Enclosure constraints
 
-Do not finalize dimensions until display measurements/mounting holes, Pi and connector access, power/HDMI cable routing, backlight-control components, ventilation, and service access are known.
+Do not finalize dimensions until display measurements/mounting holes, Pi and connector access, power and DSI ribbon routing, backlight-control components, ventilation, and service access are known.
 
 Soft Box, Prism, Retro TV, and Pixel Glass remain design directions. Retro TV + Soft Box may provide useful internal volume, but no form is final.
 
