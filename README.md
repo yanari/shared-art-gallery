@@ -18,6 +18,8 @@ Before changing code or proposing implementation, read these files in order:
 6. [Hardware](docs/HARDWARE.md)
 7. [Roadmap](docs/ROADMAP.md)
 8. [Learning guide](docs/LEARNING_GUIDE.md)
+9. [Design — propostas visuais](docs/design/README.md) (WORKING HYPOTHESIS)
+10. [Revisão externa de 16/12/2026](docs/reviews/2026-12-16-validacao-independente-claude.md) (não é decisão)
 
 ## Collaboration principles
 

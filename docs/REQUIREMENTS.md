@@ -17,6 +17,7 @@
 | FR-09 | Player starts automatically after boot. | WORKING HYPOTHESIS / autonomy requirement |
 | FR-10 | System recovers from temporary network/service interruptions. | OPEN implementation |
 | FR-11 | Initial gallery can be curated before delivery. | DECIDED |
+| FR-12 | Each contributor sees their own items labeled with their own display name and the other contributor's items labeled with a configurable affectionate nickname. Real names and the nickname live in app configuration, never in this repository. See [design](design/README.md). | DECIDED (owner, 2026-12-16) |
 
 ## Non-functional requirements
 
