@@ -39,7 +39,6 @@ Build a working MVP in approximately seven calendar days, assuming intensive AI-
 
 ## Conventions
 
-- Documentation and explanations: Brazilian Portuguese.
-- Source code, identifiers, branches, and commit messages: English.
+- Language: everything committed to this repository (documentation, ADRs, source code, identifiers, branches, and commit messages) is written in English.
 - Architectural decisions: ADR-style records in `docs/decisions/`.
-- Never commit secrets, credentials, or private gallery content.
+- Never commit secrets or credentials (including Wi-Fi credentials), private gallery content, or the real names of the people involved. This repository is public.
