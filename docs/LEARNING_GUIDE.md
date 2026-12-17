@@ -12,7 +12,7 @@ Less familiar areas to teach progressively: Linux on Raspberry Pi, processes/ser
 
 1. **Goal:** problem and observable result.
 2. **Plan:** small steps and relevant files.
-3. **Concepts:** explain only what is needed now; retain correct English technical terms with Portuguese explanations.
+3. **Concepts:** explain only what is needed now; use the correct technical terms and explain them in plain language.
 4. **Implementation:** small inspectable changes; explain meaningful choices and dependencies.
 5. **Verification:** exact commands/interactions, expected result, failure signals.
 6. **Learning checkpoint:** one practical experiment, prediction, or explanation.
@@ -45,4 +45,4 @@ The owner may ask other models for independent reviews. Include relevant product
 | Backlight | Explain the verified control mechanism and what is electrically switched |
 | Integration | Trace a contribution from phone to physical display |
 
-Documentation and explanations: Brazilian Portuguese. Code identifiers: English.
+All repository content is in English (see the conventions in `README.md`).

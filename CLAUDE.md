@@ -93,7 +93,7 @@ Pixel art is a supported content style, not a reason to restrict the product to 
 
 When a decision, requirement, architecture, or milestone changes, update the relevant documentation in the same task. Add an ADR for meaningful architecture changes, update roadmap status honestly, preserve unresolved questions, and keep the README accurate.
 
-Documentation and explanations must be in Brazilian Portuguese. Source code, identifiers, and commits use English.
+All repository content (documentation, ADRs, source code, identifiers, branches, and commit messages) must be in English.
 
 ## 9. Working style
 

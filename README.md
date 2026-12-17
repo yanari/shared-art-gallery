@@ -4,7 +4,7 @@ A small, autonomous, shared digital art gallery designed as a decorative object 
 
 The device displays a curated, rotating collection of photographs, illustrations, freehand drawings, handwritten notes-as-art, and pixel art contributed through a mobile-friendly web application. It is intentionally **not** a messaging device, notification terminal, clock, or interactive assistant.
 
-> Project status: discovery and hardware validation. Product direction is established; several implementation choices remain open.
+> Project status: discovery and hardware validation. Product direction is established; the display is not yet selected (see [ADR-005](docs/decisions/ADR-005-display-selection.md)) and several implementation choices remain open. No code yet.
 
 ## Start here (especially for Claude Code)
 
@@ -35,11 +35,10 @@ AI assistance is welcome, but generated code must remain understandable to the p
 
 ## Current target
 
-Build a working MVP in approximately seven calendar days, assuming intensive AI-assisted development and focused daily work. This is an aggressive target, not a guarantee. The physical enclosure and exact display/backlight behavior are the largest schedule risks. See [roadmap](docs/ROADMAP.md).
+Build a working, presentable MVP in stages, with intensive AI-assisted development. The original seven-day estimate is no longer a hard deadline. Software work proceeds on a TV while the display ships. The exact display/backlight behavior and the physical enclosure are the largest schedule risks. See [roadmap](docs/ROADMAP.md).
 
 ## Conventions
 
-- Documentation and explanations: Brazilian Portuguese.
-- Source code, identifiers, branches, and commit messages: English.
+- Language: everything committed to this repository (documentation, ADRs, source code, identifiers, branches, and commit messages) is written in English.
 - Architectural decisions: ADR-style records in `docs/decisions/`.
-- Never commit secrets, credentials, or private gallery content.
+- Never commit secrets or credentials (including Wi-Fi credentials), private gallery content, or the real names of the people involved. This repository is public.
