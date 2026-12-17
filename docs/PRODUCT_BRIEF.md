@@ -23,6 +23,7 @@ Supported content: photographs, conventional illustrations and images, freehand 
 - The physical display rotates through the collection automatically.
 - Playback should be calm rather than a rapid slideshow.
 - The device should require little or no physical interaction and no routine maintenance by the recipient.
+- Touch input is not required (owner, 2026-12-17). Proposed: if the selected display has touch, disable it in the MVP (FR-15).
 - Exact rotation cadence, ordering, and prioritization of new contributions remain open.
 
 ## 5. Physical context
@@ -54,7 +55,9 @@ The device synchronizes new contributions when connected, caches synchronized co
 - Night: LCD backlight fully off; Raspberry Pi remains powered and may continue synchronization/maintenance.
 - Morning: backlight returns automatically.
 
-A black image is insufficient because an LCD backlight may still glow. The selected display must support actual backlight-off behavior via documented control or a validated external circuit. Exact schedule and control method remain OPEN.
+A black image is insufficient because an LCD backlight may still glow. The selected display must support actual backlight-off behavior via documented control or a validated external circuit.
+
+**DECIDED schedule (2026-12-17):** backlight off at 00:00 and on at 08:30 local time, configurable. During the day the display stays on whether or not anyone is home. The control method remains OPEN (ADR-005).
 
 ## 9. Non-goals
 
